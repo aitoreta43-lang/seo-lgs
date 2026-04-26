@@ -1,0 +1,40 @@
+# Legit Store - Ultimate SEO Optimized robots.txt
+# Last updated: 2026-04-26
+
+# Allow all crawlers by default
+User-agent: *
+Allow: /
+
+# Specific directives for search engines
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 1
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+User-agent: Slurp
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+# Disallow private/admin areas (if they exist)
+Disallow: /admin/
+Disallow: /private/
+Disallow: /temp/
+Disallow: /cache/
+
+# Allow crawling of CSS and JS for rendering
+Allow: /css/
+Allow: /js/
+
+# Sitemap location
+Sitemap: https://legit-store.today/sitemap.xml
+
+# Crawl delay to prevent server overload
+Crawl-delay: 1
+
+# Request rate (pages per second)
+Request-rate: 10/1s
